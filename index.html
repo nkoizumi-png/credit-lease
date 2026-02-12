@@ -1,0 +1,1537 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>信販・リース業界 詳細構造図 2026</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700;900&family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Noto Sans JP', sans-serif;
+            background: linear-gradient(135deg, #0a0e27 0%, #1a1f3a 100%);
+            color: #e0e6ed;
+            line-height: 1.6;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 1800px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 60px;
+            padding: 40px;
+            background: linear-gradient(135deg, #1e2749 0%, #2a3354 100%);
+            border-radius: 20px;
+            border: 2px solid #3d4b6e;
+            position: relative;
+            overflow: hidden;
+        }
+
+        header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                radial-gradient(circle at 20% 50%, rgba(88, 166, 255, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 80% 50%, rgba(255, 88, 166, 0.1) 0%, transparent 50%);
+            pointer-events: none;
+        }
+
+        h1 {
+            font-family: 'Zen Kaku Gothic New', sans-serif;
+            font-size: 3.5em;
+            font-weight: 900;
+            margin-bottom: 20px;
+            background: linear-gradient(135deg, #58a6ff 0%, #ff58a6 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            position: relative;
+            z-index: 1;
+        }
+
+        .subtitle {
+            font-size: 1.2em;
+            color: #a8b8d8;
+            font-weight: 300;
+            position: relative;
+            z-index: 1;
+        }
+
+        .overview {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-bottom: 50px;
+        }
+
+        .stat-card {
+            background: linear-gradient(135deg, #1e2749 0%, #252d4a 100%);
+            padding: 30px;
+            border-radius: 15px;
+            border: 2px solid #3d4b6e;
+            transition: all 0.3s ease;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-5px);
+            border-color: #58a6ff;
+            box-shadow: 0 10px 30px rgba(88, 166, 255, 0.3);
+        }
+
+        .stat-number {
+            font-size: 2.5em;
+            font-weight: 900;
+            color: #58a6ff;
+            margin-bottom: 10px;
+        }
+
+        .stat-label {
+            font-size: 0.95em;
+            color: #a8b8d8;
+        }
+
+        .section-title {
+            font-family: 'Zen Kaku Gothic New', sans-serif;
+            font-size: 2.2em;
+            font-weight: 900;
+            margin: 50px 0 30px;
+            padding: 20px;
+            background: linear-gradient(90deg, rgba(88, 166, 255, 0.2) 0%, transparent 100%);
+            border-left: 5px solid #58a6ff;
+            border-radius: 5px;
+        }
+
+        .layer-container {
+            margin-bottom: 40px;
+            position: relative;
+        }
+
+        .layer-header {
+            font-size: 1.5em;
+            font-weight: 700;
+            padding: 15px 25px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .layer-1 { background: linear-gradient(135deg, #ff6b6b 0%, #ff5252 100%); }
+        .layer-2 { background: linear-gradient(135deg, #ffa726 0%, #ff9800 100%); }
+        .layer-3 { background: linear-gradient(135deg, #66bb6a 0%, #4caf50 100%); }
+        .layer-4 { background: linear-gradient(135deg, #42a5f5 0%, #2196f3 100%); }
+        .layer-5 { background: linear-gradient(135deg, #ab47bc 0%, #9c27b0 100%); }
+        .layer-6 { background: linear-gradient(135deg, #ec407a 0%, #e91e63 100%); }
+
+        .layer-number {
+            width: 40px;
+            height: 40px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 900;
+            font-size: 1.2em;
+        }
+
+        .company-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .company-card {
+            background: linear-gradient(135deg, #1e2749 0%, #252d4a 100%);
+            border: 2px solid #3d4b6e;
+            border-radius: 15px;
+            padding: 25px;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .company-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: linear-gradient(90deg, #58a6ff, #ff58a6);
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.3s ease;
+        }
+
+        .company-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .company-card:hover {
+            transform: translateY(-8px);
+            border-color: #58a6ff;
+            box-shadow: 0 15px 40px rgba(88, 166, 255, 0.4);
+        }
+
+        .company-name {
+            font-size: 1.4em;
+            font-weight: 700;
+            margin-bottom: 15px;
+            color: #58a6ff;
+        }
+
+        .company-type {
+            display: inline-block;
+            padding: 5px 15px;
+            background: rgba(88, 166, 255, 0.2);
+            border-radius: 20px;
+            font-size: 0.85em;
+            margin-bottom: 15px;
+            color: #58a6ff;
+            font-weight: 500;
+        }
+
+        .company-info {
+            margin-bottom: 10px;
+            padding-left: 20px;
+            position: relative;
+            font-size: 0.95em;
+            color: #c5d1e0;
+        }
+
+        .company-info::before {
+            content: '▸';
+            position: absolute;
+            left: 0;
+            color: #58a6ff;
+        }
+
+        .company-highlight {
+            background: rgba(255, 88, 166, 0.1);
+            padding: 12px;
+            border-radius: 8px;
+            margin-top: 15px;
+            border-left: 3px solid #ff58a6;
+            font-size: 0.9em;
+        }
+
+        .process-flow {
+            background: linear-gradient(135deg, #1a1f3a 0%, #252d4a 100%);
+            padding: 40px;
+            border-radius: 20px;
+            border: 2px solid #3d4b6e;
+            margin: 40px 0;
+        }
+
+        .flow-title {
+            font-size: 1.8em;
+            font-weight: 700;
+            margin-bottom: 30px;
+            text-align: center;
+            color: #58a6ff;
+        }
+
+        .flow-steps {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .flow-step {
+            flex: 1;
+            min-width: 180px;
+            background: linear-gradient(135deg, #2a3354 0%, #1e2749 100%);
+            padding: 25px;
+            border-radius: 15px;
+            text-align: center;
+            border: 2px solid #3d4b6e;
+            position: relative;
+            transition: all 0.3s ease;
+        }
+
+        .flow-step:hover {
+            transform: scale(1.05);
+            border-color: #58a6ff;
+            box-shadow: 0 10px 30px rgba(88, 166, 255, 0.3);
+        }
+
+        .flow-step::after {
+            content: '→';
+            position: absolute;
+            right: -30px;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 2em;
+            color: #58a6ff;
+        }
+
+        .flow-step:last-child::after {
+            display: none;
+        }
+
+        .step-number {
+            width: 35px;
+            height: 35px;
+            background: #58a6ff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 15px;
+            font-weight: 900;
+            color: #0a0e27;
+        }
+
+        .step-name {
+            font-weight: 700;
+            margin-bottom: 8px;
+            font-size: 1.1em;
+        }
+
+        .step-desc {
+            font-size: 0.85em;
+            color: #a8b8d8;
+        }
+
+        .contract-types {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+
+        .contract-card {
+            background: linear-gradient(135deg, #2a3354 0%, #1e2749 100%);
+            padding: 25px;
+            border-radius: 15px;
+            border: 2px solid #3d4b6e;
+            transition: all 0.3s ease;
+        }
+
+        .contract-card:hover {
+            border-color: #ff58a6;
+            box-shadow: 0 10px 30px rgba(255, 88, 166, 0.3);
+            transform: translateY(-5px);
+        }
+
+        .contract-title {
+            font-size: 1.3em;
+            font-weight: 700;
+            margin-bottom: 15px;
+            color: #ff58a6;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .contract-icon {
+            width: 30px;
+            height: 30px;
+            background: rgba(255, 88, 166, 0.2);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 900;
+        }
+
+        .contract-parties {
+            margin-bottom: 15px;
+            padding: 12px;
+            background: rgba(88, 166, 255, 0.1);
+            border-radius: 8px;
+            font-size: 0.9em;
+        }
+
+        .contract-detail {
+            margin-bottom: 8px;
+            padding-left: 20px;
+            position: relative;
+            font-size: 0.9em;
+            color: #c5d1e0;
+        }
+
+        .contract-detail::before {
+            content: '•';
+            position: absolute;
+            left: 0;
+            color: #ff58a6;
+            font-size: 1.2em;
+        }
+
+        .issues-section {
+            background: linear-gradient(135deg, #1a1f3a 0%, #252d4a 100%);
+            padding: 40px;
+            border-radius: 20px;
+            border: 2px solid #3d4b6e;
+            margin: 40px 0;
+        }
+
+        .issue-category {
+            margin-bottom: 30px;
+        }
+
+        .issue-header {
+            font-size: 1.5em;
+            font-weight: 700;
+            margin-bottom: 20px;
+            padding: 15px 25px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .issue-econtract { background: linear-gradient(135deg, #66bb6a 0%, #4caf50 100%); }
+        .issue-aireview { background: linear-gradient(135deg, #42a5f5 0%, #2196f3 100%); }
+        .issue-management { background: linear-gradient(135deg, #ab47bc 0%, #9c27b0 100%); }
+
+        .issue-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 15px;
+        }
+
+        .issue-item {
+            background: linear-gradient(135deg, #2a3354 0%, #1e2749 100%);
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 4px solid;
+            transition: all 0.3s ease;
+        }
+
+        .issue-item.econtract { border-left-color: #66bb6a; }
+        .issue-item.aireview { border-left-color: #42a5f5; }
+        .issue-item.management { border-left-color: #ab47bc; }
+
+        .issue-item:hover {
+            transform: translateX(10px);
+            box-shadow: -5px 5px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .issue-name {
+            font-weight: 700;
+            margin-bottom: 8px;
+            font-size: 1.1em;
+        }
+
+        .issue-desc {
+            font-size: 0.9em;
+            color: #a8b8d8;
+            line-height: 1.5;
+        }
+
+        .matrix-table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0;
+            margin: 30px 0;
+            background: linear-gradient(135deg, #1e2749 0%, #252d4a 100%);
+            border-radius: 15px;
+            overflow: hidden;
+            border: 2px solid #3d4b6e;
+        }
+
+        .matrix-table th {
+            background: linear-gradient(135deg, #58a6ff 0%, #2196f3 100%);
+            color: #fff;
+            padding: 20px;
+            font-weight: 700;
+            text-align: left;
+            font-size: 1.1em;
+        }
+
+        .matrix-table td {
+            padding: 18px 20px;
+            border-bottom: 1px solid #3d4b6e;
+            color: #c5d1e0;
+        }
+
+        .matrix-table tr:hover td {
+            background: rgba(88, 166, 255, 0.1);
+        }
+
+        .influence-high {
+            color: #ff6b6b;
+            font-weight: 700;
+        }
+
+        .influence-medium {
+            color: #ffa726;
+            font-weight: 700;
+        }
+
+        .influence-low {
+            color: #66bb6a;
+            font-weight: 700;
+        }
+
+        .trend-box {
+            background: linear-gradient(135deg, #ff58a6 0%, #ff6b6b 100%);
+            padding: 30px;
+            border-radius: 15px;
+            margin: 30px 0;
+            color: #fff;
+        }
+
+        .trend-title {
+            font-size: 1.8em;
+            font-weight: 900;
+            margin-bottom: 20px;
+        }
+
+        .trend-item {
+            margin-bottom: 15px;
+            padding-left: 30px;
+            position: relative;
+            font-size: 1.05em;
+            line-height: 1.7;
+        }
+
+        .trend-item::before {
+            content: '◆';
+            position: absolute;
+            left: 0;
+            font-size: 1.2em;
+        }
+
+        @media print {
+            body {
+                background: white;
+                color: black;
+            }
+            
+            .company-card, .stat-card, .flow-step, .contract-card {
+                break-inside: avoid;
+                page-break-inside: avoid;
+            }
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2em;
+            }
+
+            .section-title {
+                font-size: 1.5em;
+            }
+
+            .company-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .flow-steps {
+                flex-direction: column;
+            }
+
+            .flow-step::after {
+                content: '↓';
+                right: auto;
+                bottom: -35px;
+                top: auto;
+                transform: none;
+            }
+
+            .flow-step:last-child::after {
+                display: none;
+            }
+        }
+
+        .legend {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin: 30px 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #1e2749 0%, #252d4a 100%);
+            border-radius: 15px;
+            border: 2px solid #3d4b6e;
+        }
+
+        .legend-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .legend-color {
+            width: 30px;
+            height: 30px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>信販・リース業界 詳細構造図</h1>
+            <p class="subtitle">Business Structure & Contract Flow Analysis 2026</p>
+        </header>
+
+        <div class="overview">
+            <div class="stat-card">
+                <div class="stat-number">5.2兆円</div>
+                <div class="stat-label">信販業界市場規模（2024年度）</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">8.8兆円</div>
+                <div class="stat-label">リース業界取扱高（2024年度）</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">約450社</div>
+                <div class="stat-label">リース会社数（地域リース含む）</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">15+種類</div>
+                <div class="stat-label">主要契約書類型</div>
+            </div>
+        </div>
+
+        <h2 class="section-title">業界構造 - 6層システム</h2>
+
+        <!-- 第1層：メガバンク系金融グループ -->
+        <div class="layer-container">
+            <div class="layer-header layer-1">
+                <div class="layer-number">1</div>
+                <div>第1層：メガバンク系金融グループ（頂点）</div>
+            </div>
+            <div class="company-grid">
+                <div class="company-card">
+                    <div class="company-name">三菱UFJフィナンシャル・グループ</div>
+                    <div class="company-type">総合金融グループ</div>
+                    <div class="company-info">総資産：約400兆円</div>
+                    <div class="company-info">従業員：約12万人（グループ連結）</div>
+                    <div class="company-info">傘下：三菱UFJニコス、三菱HCキャピタル</div>
+                    <div class="company-info">シェア：信販業界トップクラス</div>
+                    <div class="company-highlight">
+                        <strong>影響力：</strong>グループ全体で信販・リース両分野を統括。資金調達力、信用力で業界を牽引。デジタル戦略の中核。
+                    </div>
+                </div>
+
+                <div class="company-card">
+                    <div class="company-name">三井住友フィナンシャルグループ</div>
+                    <div class="company-type">総合金融グループ</div>
+                    <div class="company-info">総資産：約280兆円</div>
+                    <div class="company-info">従業員：約7.5万人（グループ連結）</div>
+                    <div class="company-info">傘下：三井住友カード、SMBC日興リース</div>
+                    <div class="company-info">シェア：クレジットカード発行枚数国内2位</div>
+                    <div class="company-highlight">
+                        <strong>影響力：</strong>Visaとの提携強化。キャッシュレス決済でリーダー的存在。法人向けリース事業も拡大中。
+                    </div>
+                </div>
+
+                <div class="company-card">
+                    <div class="company-name">みずほフィナンシャルグループ</div>
+                    <div class="company-type">総合金融グループ</div>
+                    <div class="company-info">総資産：約230兆円</div>
+                    <div class="company-info">従業員：約6万人（グループ連結）</div>
+                    <div class="company-info">傘下：オリエントコーポレーション、みずほリース</div>
+                    <div class="company-info">シェア：オートローン分野で強み</div>
+                    <div class="company-highlight">
+                        <strong>影響力：</strong>オリコを核とした信販事業。自動車ディーラー向けファイナンス、不動産リースに強み。
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 第2層：大手信販会社 -->
+        <div class="layer-container">
+            <div class="layer-header layer-2">
+                <div class="layer-number">2</div>
+                <div>第2層：大手信販会社（中核プレイヤー）</div>
+            </div>
+            <div class="company-grid">
+                <div class="company-card">
+                    <div class="company-name">三菱UFJニコス</div>
+                    <div class="company-type">信販会社</div>
+                    <div class="company-info">本社：東京都千代田区</div>
+                    <div class="company-info">営業収益：約2,800億円</div>
+                    <div class="company-info">従業員：約3,200人</div>
+                    <div class="company-info">カード会員：約1,800万人</div>
+                    <div class="company-info">主要事業：クレジットカード、ショッピングクレジット、オートローン</div>
+                    <div class="company-highlight">
+                        <strong>特徴：</strong>MUFG、DC、NICOSの3ブランド統合。加盟店数約100万店舗。提携カード事業に強み。
+                    </div>
+                </div>
+
+                <div class="company-card">
+                    <div class="company-name">三井住友カード</div>
+                    <div class="company-type">信販会社</div>
+                    <div class="company-info">本社：東京都港区</div>
+                    <div class="company-info">営業収益：約4,200億円</div>
+                    <div class="company-info">従業員：約2,800人</div>
+                    <div class="company-info">カード会員：約3,000万人</div>
+                    <div class="company-info">主要事業：クレジットカード、決済サービス、会員サービス</div>
+                    <div class="company-highlight">
+                        <strong>特徴：</strong>Visaとの強固な提携。若年層向けデジタル戦略。Vポイント経済圏を構築。
+                    </div>
+                </div>
+
+                <div class="company-card">
+                    <div class="company-name">オリエントコーポレーション（オリコ）</div>
+                    <div class="company-type">信販会社</div>
+                    <div class="company-info">本社：東京都千代田区</div>
+                    <div class="company-info">営業収益：約2,400億円</div>
+                    <div class="company-info">従業員：約3,500人</div>
+                    <div class="company-info">カード会員：約1,000万人</div>
+                    <div class="company-info">主要事業：オートローン、ショッピングクレジット、カードローン</div>
+                    <div class="company-highlight">
+                        <strong>特徴：</strong>オートローンで国内トップシェア。自動車ディーラーとの強固な関係。住宅ローン保証も展開。
+                    </div>
+                </div>
+
+                <div class="company-card">
+                    <div class="company-name">ジャックス</div>
+                    <div class="company-type">信販会社</div>
+                    <div class="company-info">本社：東京都渋谷区</div>
+                    <div class="company-info">営業収益：約1,900億円</div>
+                    <div class="company-info">従業員：約2,600人</div>
+                    <div class="company-info">カード会員：約900万人</div>
+                    <div class="company-info">主要事業：ショッピングクレジット、オートローン、カード事業</div>
+                    <div class="company-highlight">
+                        <strong>特徴：</strong>リフォームローンに強み。太陽光発電システムの割賦販売でシェア拡大。地方銀行との提携多数。
+                    </div>
+                </div>
+
+                <div class="company-card">
+                    <div class="company-name">セディナ（現：三井住友カード傘下）</div>
+                    <div class="company-type">信販会社</div>
+                    <div class="company-info">本社：東京都港区</div>
+                    <div class="company-info">営業収益：約1,500億円（統合前）</div>
+                    <div class="company-info">カード会員：約700万人</div>
+                    <div class="company-info">主要事業：クレジットカード、ショッピングクレジット</div>
+                    <div class="company-highlight">
+                        <strong>特徴：</strong>2019年に三井住友カードと経営統合。OMC、CF、Quoqカードのブランド保有。
+                    </div>
+                </div>
+
+                <div class="company-card">
+                    <div class="company-name">アプラス（新生銀行グループ）</div>
+                    <div class="company-type">信販会社</div>
+                    <div class="company-info">本社：大阪府大阪市</div>
+                    <div class="company-info">営業収益：約1,200億円</div>
+                    <div class="company-info">従業員：約1,800人</div>
+                    <div class="company-info">カード会員：約500万人</div>
+                    <div class="company-info">主要事業：ショッピングクレジット、オートローン、カード事業</div>
+                    <div class="company-highlight">
+                        <strong>特徴：</strong>関西地盤の老舗信販。デンタルローン、メディカルローンに特化した商品展開。
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 第3層：大手リース会社 -->
+        <div class="layer-container">
+            <div class="layer-header layer-3">
+                <div class="layer-number">3</div>
+                <div>第3層：大手リース会社（設備投資の中核）</div>
+            </div>
+            <div class="company-grid">
+                <div class="company-card">
+                    <div class="company-name">三菱HCキャピタル</div>
+                    <div class="company-type">総合リース会社</div>
+                    <div class="company-info">本社：東京都千代田区</div>
+                    <div class="company-info">営業資産：約8.5兆円</div>
+                    <div class="company-info">従業員：約1,800人（連結約1.1万人）</div>
+                    <div class="company-info">シェア：国内リース業界首位</div>
+                    <div class="company-info">主要事業：設備リース、航空機リース、環境エネルギー、不動産</div>
+                    <div class="company-highlight">
+                        <strong>特徴：</strong>2021年に三菱UFJリースと日立キャピタルが統合。航空機リースで世界トップ5。再エネ投資に注力。
+                    </div>
+                </div>
+
+                <div class="company-card">
+                    <div class="company-name">東京センチュリー</div>
+                    <div class="company-type">総合リース会社</div>
+                    <div class="company-info">本社：東京都千代田区</div>
+                    <div class="company-info">営業資産：約4.5兆円</div>
+                    <div class="company-info">従業員：約900人（連結約6,000人）</div>
+                    <div class="company-info">シェア：国内リース業界2位</div>
+                    <div class="company-info">主要事業：設備リース、オートリース、航空機リース、太陽光発電</div>
+                    <div class="company-highlight">
+                        <strong>特徴：</strong>伊藤忠商事が筆頭株主。オートリースでトップシェア。海外展開積極的（ASEAN、米国）。
+                    </div>
+                </div>
+
+                <div class="company-card">
+                    <div class="company-name">オリックス</div>
+                    <div class="company-type">総合金融サービス</div>
+                    <div class="company-info">本社：東京都港区</div>
+                    <div class="company-info">総資産：約12兆円</div>
+                    <div class="company-info">従業員：約3.5万人（連結）</div>
+                    <div class="company-info">シェア：独立系リース最大手</div>
+                    <div class="company-info">主要事業：リース、不動産、環境エネルギー、コンセッション</div>
+                    <div class="company-highlight">
+                        <strong>特徴：</strong>独立系総合金融グループ。不動産、PE投資、空港運営まで多角化。グローバル展開（40カ国）。
+                    </div>
+                </div>
+
+                <div class="company-card">
+                    <div class="company-name">芙蓉総合リース</div>
+                    <div class="company-type">総合リース会社</div>
+                    <div class="company-info">本社：東京都千代田区</div>
+                    <div class="company-info">営業資産：約2.8兆円</div>
+                    <div class="company-info">従業員：約700人（連結約2,500人）</div>
+                    <div class="company-info">シェア：みずほグループ中核リース会社</div>
+                    <div class="company-info">主要事業：設備リース、不動産リース、航空機リース</div>
+                    <div class="company-highlight">
+                        <strong>特徴：</strong>みずほFG傘下。中堅・中小企業向けリースに強み。医療機器リースで実績。
+                    </div>
+                </div>
+
+                <div class="company-card">
+                    <div class="company-name">NTTファイナンス</div>
+                    <div class="company-type">総合リース会社</div>
+                    <div class="company-info">本社：東京都港区</div>
+                    <div class="company-info">営業資産：約1.5兆円</div>
+                    <div class="company-info">従業員：約800人</div>
+                    <div class="company-info">シェア：通信・IT機器リースに特化</div>
+                    <div class="company-info">主要事業：ICT機器リース、通信料金回収代行、カード事業</div>
+                    <div class="company-highlight">
+                        <strong>特徴：</strong>NTTグループの金融中核企業。データセンター、クラウド関連設備リースに強み。
+                    </div>
+                </div>
+
+                <div class="company-card">
+                    <div class="company-name">三井住友ファイナンス&リース</div>
+                    <div class="company-type">総合リース会社</div>
+                    <div class="company-info">本社：東京都千代田区</div>
+                    <div class="company-info">営業資産：約5兆円</div>
+                    <div class="company-info">従業員：約2,500人（連結）</div>
+                    <div class="company-info">シェア：SMBCグループ中核リース会社</div>
+                    <div class="company-info">主要事業：設備リース、航空機リース、不動産、インフラ投資</div>
+                    <div class="company-highlight">
+                        <strong>特徴：</strong>住友商事とSMBCの合弁。航空機、船舶などビッグチケット案件に強み。
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 第4層：専業・独立系リース会社 -->
+        <div class="layer-container">
+            <div class="layer-header layer-4">
+                <div class="layer-number">4</div>
+                <div>第4層：専業・独立系リース会社</div>
+            </div>
+            <div class="company-grid">
+                <div class="company-card">
+                    <div class="company-name">昭和リース</div>
+                    <div class="company-type">独立系リース</div>
+                    <div class="company-info">本社：東京都港区</div>
+                    <div class="company-info">営業資産：約6,000億円</div>
+                    <div class="company-info">従業員：約400人</div>
+                    <div class="company-info">主要事業：IT機器リース、工作機械リース、医療機器リース</div>
+                    <div class="company-highlight">
+                        <strong>特徴：</strong>中堅独立系。中小企業向けに柔軟な審査対応。地域密着型営業。
+                    </div>
+                </div>
+
+                <div class="company-card">
+                    <div class="company-name">興銀リース</div>
+                    <div class="company-type">独立系リース</div>
+                    <div class="company-info">本社：東京都港区</div>
+                    <div class="company-info">営業資産：約1兆円</div>
+                    <div class="company-info">従業員：約300人</div>
+                    <div class="company-info">主要事業：不動産リース、航空機リース、環境エネルギー</div>
+                    <div class="company-highlight">
+                        <strong>特徴：</strong>旧興銀系。大型不動産案件、インフラ投資に特化。機関投資家的色合い。
+                    </div>
+                </div>
+
+                <div class="company-card">
+                    <div class="company-name">JA三井リース</div>
+                    <div class="company-type">系統金融系リース</div>
+                    <div class="company-info">本社：東京都中央区</div>
+                    <div class="company-info">営業資産：約8,000億円</div>
+                    <div class="company-info">従業員：約500人</div>
+                    <div class="company-info">主要事業：農業機械リース、不動産リース、環境エネルギー</div>
+                    <div class="company-highlight">
+                        <strong>特徴：</strong>JA（農協）グループと三井物産の合弁。農業関連設備リースに強み。
+                    </div>
+                </div>
+
+                <div class="company-card">
+                    <div class="company-name">トヨタファイナンス</div>
+                    <div class="company-type">メーカー系リース</div>
+                    <div class="company-info">本社：愛知県名古屋市</div>
+                    <div class="company-info">営業資産：約4兆円</div>
+                    <div class="company-info">従業員：約1,200人</div>
+                    <div class="company-info">主要事業：自動車リース、販売金融、保険代理店</div>
+                    <div class="company-highlight">
+                        <strong>特徴：</strong>トヨタグループの金融中核。レンタカー、カーシェアも展開。残価設定型ローンで業界リード。
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 第5層：地域リース会社・系統金融機関系 -->
+        <div class="layer-container">
+            <div class="layer-header layer-5">
+                <div class="layer-number">5</div>
+                <div>第5層：地域リース会社・系統金融機関系</div>
+            </div>
+            <div class="company-grid">
+                <div class="company-card">
+                    <div class="company-name">地方銀行系リース会社（約60社）</div>
+                    <div class="company-type">地域金融系リース</div>
+                    <div class="company-info">例：横浜銀行リース、千葉銀リース、常陽リース等</div>
+                    <div class="company-info">営業資産：各社100億〜1,000億円規模</div>
+                    <div class="company-info">主要事業：地元企業向け設備リース、オートリース</div>
+                    <div class="company-highlight">
+                        <strong>特徴：</strong>親銀行の営業基盤を活用。地域中小企業に密着。迅速な審査対応が強み。
+                    </div>
+                </div>
+
+                <div class="company-card">
+                    <div class="company-name">信用金庫系リース会社（約30社）</div>
+                    <div class="company-type">協同組織金融系</div>
+                    <div class="company-info">例：しんきんリース、信金リース等</div>
+                    <div class="company-info">営業資産：各社50億〜500億円規模</div>
+                    <div class="company-info">主要事業：小規模事業者向けリース、設備導入支援</div>
+                    <div class="company-highlight">
+                        <strong>特徴：</strong>小規模事業者、個人事業主への柔軟対応。地域経済の設備投資を下支え。
+                    </div>
+                </div>
+
+                <div class="company-card">
+                    <div class="company-name">JA共済連（農協系）</div>
+                    <div class="company-type">系統金融組織</div>
+                    <div class="company-info">本部：東京都千代田区</div>
+                    <div class="company-info">総資産：約60兆円</div>
+                    <div class="company-info">主要事業：共済事業、リース保証、農機具ローン</div>
+                    <div class="company-highlight">
+                        <strong>特徴：</strong>農業従事者向け金融サービス。農機具の割賦販売、リース保証で独自のポジション。
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 第6層：加盟店・販売店・代理店ネットワーク -->
+        <div class="layer-container">
+            <div class="layer-header layer-6">
+                <div class="layer-number">6</div>
+                <div>第6層：加盟店・販売店・代理店ネットワーク</div>
+            </div>
+            <div class="company-grid">
+                <div class="company-card">
+                    <div class="company-name">クレジットカード加盟店</div>
+                    <div class="company-type">販売拠点</div>
+                    <div class="company-info">総数：約400万店舗（国内）</div>
+                    <div class="company-info">分類：小売、飲食、EC、サービス業等</div>
+                    <div class="company-info">役割：カード決済受付、顧客接点</div>
+                    <div class="company-highlight">
+                        <strong>特徴：</strong>信販会社の収益基盤。加盟店手数料（2〜7%）が主要収益源。QR決済との競合激化。
+                    </div>
+                </div>
+
+                <div class="company-card">
+                    <div class="company-name">自動車ディーラー（全国約6,000店舗）</div>
+                    <div class="company-type">オートローン・リース取扱店</div>
+                    <div class="company-info">トヨタ系、日産系、ホンダ系等のディーラー網</div>
+                    <div class="company-info">役割：オートローン、残価設定型ローン、リース契約の窓口</div>
+                    <div class="company-highlight">
+                        <strong>特徴：</strong>自動車販売の7割が信販・リース利用。ディーラーは信販会社から販売手数料収入。
+                    </div>
+                </div>
+
+                <div class="company-card">
+                    <div class="company-name">住宅メーカー・工務店</div>
+                    <div class="company-type">住宅ローン・リフォームローン取扱店</div>
+                    <div class="company-info">大手：積水ハウス、大和ハウス、住友林業等</div>
+                    <div class="company-info">役割：住宅ローン保証、リフォームローン仲介</div>
+                    <div class="company-highlight">
+                        <strong>特徴：</strong>信販会社が住宅ローン保証事業を展開。太陽光発電システムの割賦販売も拡大。
+                    </div>
+                </div>
+
+                <div class="company-card">
+                    <div class="company-name">家電量販店・ECサイト</div>
+                    <div class="company-type">ショッピングクレジット取扱店</div>
+                    <div class="company-info">ヨドバシカメラ、ビックカメラ、Amazon等</div>
+                    <div class="company-info">役割：分割払い、ボーナス払いの提供</div>
+                    <div class="company-highlight">
+                        <strong>特徴：</strong>高額商品の購買促進。信販会社との提携で金利キャンペーン実施。BNPL（後払い）サービスも台頭。
+                    </div>
+                </div>
+
+                <div class="company-card">
+                    <div class="company-name">医療機関・歯科医院</div>
+                    <div class="company-type">メディカルローン取扱店</div>
+                    <div class="company-info">美容外科、歯科医院、眼科クリニック等</div>
+                    <div class="company-info">役割：自由診療の分割払い提供</div>
+                    <div class="company-highlight">
+                        <strong>特徴：</strong>インプラント、矯正歯科、美容医療で需要増。デンタルローン市場は年間約500億円規模。
+                    </div>
+                </div>
+
+                <div class="company-card">
+                    <div class="company-name">OA機器販売店・IT企業</div>
+                    <div class="company-type">設備リース取扱店</div>
+                    <div class="company-info">リコー、富士フイルムBI、各地域のIT商社等</div>
+                    <div class="company-info">役割：複合機、サーバー、ソフトウェアのリース提案</div>
+                    <div class="company-highlight">
+                        <strong>特徴：</strong>中小企業のIT投資を後押し。保守サービスとセット提案。クラウド移行でリース需要は減少傾向。
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 業務プロセスフロー -->
+        <div class="process-flow">
+            <h3 class="flow-title">信販・リース業界の標準業務プロセスフロー</h3>
+            <div class="flow-steps">
+                <div class="flow-step">
+                    <div class="step-number">1</div>
+                    <div class="step-name">顧客接触</div>
+                    <div class="step-desc">加盟店・販売店での商品購入/設備導入検討</div>
+                </div>
+                <div class="flow-step">
+                    <div class="step-number">2</div>
+                    <div class="step-name">申込受付</div>
+                    <div class="step-desc">信販・リース申込書記入、本人確認書類提出</div>
+                </div>
+                <div class="flow-step">
+                    <div class="step-number">3</div>
+                    <div class="step-name">与信審査</div>
+                    <div class="step-desc">信用情報照会、収入確認、スコアリング判定</div>
+                </div>
+                <div class="flow-step">
+                    <div class="step-number">4</div>
+                    <div class="step-name">契約締結</div>
+                    <div class="step-desc">契約書作成・署名・印鑑押印、重要事項説明</div>
+                </div>
+                <div class="flow-step">
+                    <div class="step-number">5</div>
+                    <div class="step-name">実行</div>
+                    <div class="step-desc">販売店への立替金支払、物件納品・設置</div>
+                </div>
+                <div class="flow-step">
+                    <div class="step-number">6</div>
+                    <div class="step-name">債権管理</div>
+                    <div class="step-desc">月次請求、入金管理、延滞督促、残高管理</div>
+                </div>
+                <div class="flow-step">
+                    <div class="step-number">7</div>
+                    <div class="step-name">契約終了</div>
+                    <div class="step-desc">完済処理/リース満了、物件返却・買取・再リース</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 契約書類型の網羅リスト -->
+        <h2 class="section-title">発生する契約書類型（網羅リスト）</h2>
+        
+        <div class="contract-types">
+            <div class="contract-card">
+                <div class="contract-title">
+                    <div class="contract-icon">01</div>
+                    クレジットカード会員規約
+                </div>
+                <div class="contract-parties">当事者：カード会社 ⇔ 会員（個人/法人）</div>
+                <div class="contract-detail">カード発行条件、利用限度額、支払方法</div>
+                <div class="contract-detail">年会費、手数料、遅延損害金の定め</div>
+                <div class="contract-detail">不正利用時の責任範囲、会員の義務</div>
+                <div class="contract-detail">個人情報の取扱い、反社チェック条項</div>
+            </div>
+
+            <div class="contract-card">
+                <div class="contract-title">
+                    <div class="contract-icon">02</div>
+                    加盟店契約
+                </div>
+                <div class="contract-parties">当事者：カード会社/信販会社 ⇔ 加盟店（小売店・EC等）</div>
+                <div class="contract-detail">加盟店手数料率（2〜7%）の設定</div>
+                <div class="contract-detail">売上データ送信方法、入金サイクル</div>
+                <div class="contract-detail">チャージバック（返品・不正利用）時の負担</div>
+                <div class="contract-detail">PCI DSS準拠、セキュリティ基準の遵守</div>
+            </div>
+
+            <div class="contract-card">
+                <div class="contract-title">
+                    <div class="contract-icon">03</div>
+                    ショッピングクレジット契約
+                </div>
+                <div class="contract-parties">当事者：信販会社 ⇔ 購入者（消費者）</div>
+                <div class="contract-detail">商品購入代金の立替、分割払条件</div>
+                <div class="contract-detail">実質年率、分割回数、月額支払額</div>
+                <div class="contract-detail">クーリングオフ、中途解約の取扱い</div>
+                <div class="contract-detail">販売店との連帯責任（抗弁権の接続）</div>
+            </div>
+
+            <div class="contract-card">
+                <div class="contract-title">
+                    <div class="contract-icon">04</div>
+                    オートローン契約
+                </div>
+                <div class="contract-parties">当事者：信販会社 ⇔ 購入者、販売店（ディーラー）</div>
+                <div class="contract-detail">自動車購入代金の融資、所有権留保</div>
+                <div class="contract-detail">残価設定型ローン（残価保証）の条件</div>
+                <div class="contract-detail">保険付保義務（車両保険、GAP保険）</div>
+                <div class="contract-detail">完済まで所有権は信販会社、担保設定</div>
+            </div>
+
+            <div class="contract-card">
+                <div class="contract-title">
+                    <div class="contract-icon">05</div>
+                    ファイナンスリース契約
+                </div>
+                <div class="contract-parties">当事者：リース会社 ⇔ ユーザー（事業者）</div>
+                <div class="contract-detail">物件の賃貸借、フルペイアウト方式</div>
+                <div class="contract-detail">リース料総額＝物件価格＋金利相当額</div>
+                <div class="contract-detail">中途解約不可、残価保証なし</div>
+                <div class="contract-detail">物件の保守管理はユーザー責任</div>
+            </div>
+
+            <div class="contract-card">
+                <div class="contract-title">
+                    <div class="contract-icon">06</div>
+                    オペレーティングリース契約
+                </div>
+                <div class="contract-parties">当事者：リース会社 ⇔ ユーザー（事業者）</div>
+                <div class="contract-detail">物件の賃貸借、ノンフルペイアウト方式</div>
+                <div class="contract-detail">リース期間終了後の物件返却・再リース・買取選択</div>
+                <div class="contract-detail">リース会社が残価リスクを負担</div>
+                <div class="contract-detail">自動車、航空機、建設機械等で活用</div>
+            </div>
+
+            <div class="contract-card">
+                <div class="contract-title">
+                    <div class="contract-icon">07</div>
+                    セールアンドリースバック契約
+                </div>
+                <div class="contract-parties">当事者：リース会社 ⇔ 資産保有企業</div>
+                <div class="contract-detail">企業保有資産をリース会社に売却</div>
+                <div class="contract-detail">売却後、同一資産をリースバック</div>
+                <div class="contract-detail">資金調達手段、オフバランス化目的</div>
+                <div class="contract-detail">不動産、工作機械、船舶等が対象</div>
+            </div>
+
+            <div class="contract-card">
+                <div class="contract-title">
+                    <div class="contract-icon">08</div>
+                    メンテナンスリース契約
+                </div>
+                <div class="contract-parties">当事者：リース会社 ⇔ ユーザー（事業者）</div>
+                <div class="contract-detail">リース料に保守・メンテナンス費用を含む</div>
+                <div class="contract-detail">自動車、コピー機、医療機器等で一般的</div>
+                <div class="contract-detail">ユーザーは管理負担軽減、定額費用化</div>
+                <div class="contract-detail">保守サービス提供者との三者契約も</div>
+            </div>
+
+            <div class="contract-card">
+                <div class="contract-title">
+                    <div class="contract-icon">09</div>
+                    住宅ローン保証委託契約
+                </div>
+                <div class="contract-parties">当事者：銀行 ⇔ 信販会社（保証会社） ⇔ 借入人</div>
+                <div class="contract-detail">借入人の債務を信販会社が保証</div>
+                <div class="contract-detail">保証料は借入人負担（または銀行負担）</div>
+                <div class="contract-detail">代位弁済時の求償権行使</div>
+                <div class="contract-detail">団体信用生命保険との連携</div>
+            </div>
+
+            <div class="contract-card">
+                <div class="contract-title">
+                    <div class="contract-icon">10</div>
+                    リフォームローン契約
+                </div>
+                <div class="contract-parties">当事者：信販会社 ⇔ 借入人（住宅所有者）</div>
+                <div class="contract-detail">住宅改修費用の融資、無担保が一般的</div>
+                <div class="contract-detail">太陽光発電システム、断熱工事等も対象</div>
+                <div class="contract-detail">工事完了確認後の実行が原則</div>
+                <div class="contract-detail">リフォーム業者との提携スキーム</div>
+            </div>
+
+            <div class="contract-card">
+                <div class="contract-title">
+                    <div class="contract-icon">11</div>
+                    デンタルローン・メディカルローン契約
+                </div>
+                <div class="contract-parties">当事者：信販会社 ⇔ 患者（借入人）</div>
+                <div class="contract-detail">自由診療費用（インプラント、矯正、美容医療等）の融資</div>
+                <div class="contract-detail">医療機関への直接支払、患者は分割返済</div>
+                <div class="contract-detail">治療中断時の取扱い、返金ルール</div>
+                <div class="contract-detail">医療機関が提携信販会社を指定</div>
+            </div>
+
+            <div class="contract-card">
+                <div class="contract-title">
+                    <div class="contract-icon">12</div>
+                    教育ローン契約
+                </div>
+                <div class="contract-parties">当事者：信販会社 ⇔ 借入人（保護者/学生）</div>
+                <div class="contract-detail">学費、教材費の融資</div>
+                <div class="contract-detail">教育機関への直接支払または本人支払</div>
+                <div class="contract-detail">在学期間中の返済猶予制度</div>
+                <div class="contract-detail">日本学生支援機構の奨学金との併用</div>
+            </div>
+
+            <div class="contract-card">
+                <div class="contract-title">
+                    <div class="contract-icon">13</div>
+                    カードローン契約
+                </div>
+                <div class="contract-parties">当事者：信販会社/銀行 ⇔ 借入人（個人）</div>
+                <div class="contract-detail">無担保、使途自由の融資枠設定</div>
+                <div class="contract-detail">極度額方式、ATM・ネットでの借入</div>
+                <div class="contract-detail">総量規制（年収の1/3まで）の適用</div>
+                <div class="contract-detail">金利上限（利息制限法20%以下）遵守</div>
+            </div>
+
+            <div class="contract-card">
+                <div class="contract-title">
+                    <div class="contract-icon">14</div>
+                    債権譲渡契約（流動化）
+                </div>
+                <div class="contract-parties">当事者：信販会社/リース会社 ⇔ 投資家/信託銀行</div>
+                <div class="contract-detail">割賦債権・リース債権の証券化</div>
+                <div class="contract-detail">SPV（特別目的会社）を通じた譲渡</div>
+                <div class="contract-detail">サービサー業務の委託</div>
+                <div class="contract-detail">オフバランス化、資金調達の多様化</div>
+            </div>
+
+            <div class="contract-card">
+                <div class="contract-title">
+                    <div class="contract-icon">15</div>
+                    業務委託契約（債権回収・与信審査等）
+                </div>
+                <div class="contract-parties">当事者：信販会社 ⇔ サービサー/BPO事業者</div>
+                <div class="contract-detail">延滞債権の回収業務委託</div>
+                <div class="contract-detail">与信審査のアウトソース（AI審査含む）</div>
+                <div class="contract-detail">コールセンター運営、督促業務</div>
+                <div class="contract-detail">個人情報保護法、貸金業法の遵守義務</div>
+            </div>
+
+            <div class="contract-card">
+                <div class="contract-title">
+                    <div class="contract-icon">16</div>
+                    提携カード発行契約
+                </div>
+                <div class="contract-parties">当事者：カード会社 ⇔ 提携先企業（航空会社、小売等）</div>
+                <div class="contract-detail">ブランドロゴの使用許諾</div>
+                <div class="contract-detail">ポイント/マイルの付与ルール</div>
+                <div class="contract-detail">顧客情報の共有範囲、マーケティング利用</div>
+                <div class="contract-detail">収益分配（会費、決済手数料の配分）</div>
+            </div>
+
+            <div class="contract-card">
+                <div class="contract-title">
+                    <div class="contract-icon">17</div>
+                    保証委託契約（リース債務保証）
+                </div>
+                <div class="contract-parties">当事者：リース会社 ⇔ 保証会社 ⇔ ユーザー</div>
+                <div class="contract-detail">リース債務の連帯保証</div>
+                <div class="contract-detail">中小企業のリース利用促進</div>
+                <div class="contract-detail">代位弁済時の求償権、担保設定</div>
+                <div class="contract-detail">信用保証協会との連携スキームも</div>
+            </div>
+
+            <div class="contract-card">
+                <div class="contract-title">
+                    <div class="contract-icon">18</div>
+                    物件売買契約（リース物件購入）
+                </div>
+                <div class="contract-parties">当事者：リース会社 ⇔ サプライヤー（機器メーカー等）</div>
+                <div class="contract-detail">リース物件の購入、所有権取得</div>
+                <div class="contract-detail">納品条件、検収基準の設定</div>
+                <div class="contract-detail">瑕疵担保責任、アフターサービス</div>
+                <div class="contract-detail">ユーザーとの三者間での物件確認</div>
+            </div>
+
+            <div class="contract-card">
+                <div class="contract-title">
+                    <div class="contract-icon">19</div>
+                    再リース契約
+                </div>
+                <div class="contract-parties">当事者：リース会社 ⇔ ユーザー（既存リース契約者）</div>
+                <div class="contract-detail">リース期間満了後の契約更新</div>
+                <div class="contract-detail">リース料の再設定（大幅減額が一般的）</div>
+                <div class="contract-detail">物件の経年劣化を考慮した評価</div>
+                <div class="contract-detail">1年単位での短期更新が多い</div>
+            </div>
+
+            <div class="contract-card">
+                <div class="contract-title">
+                    <div class="contract-icon">20</div>
+                    BNPL（Buy Now Pay Later）利用規約
+                </div>
+                <div class="contract-parties">当事者：BNPL事業者 ⇔ 消費者</div>
+                <div class="contract-detail">後払い決済サービスの提供</div>
+                <div class="contract-detail">分割手数料無料または低金利設定</div>
+                <div class="contract-detail">与信審査の簡素化、即時承認</div>
+                <div class="contract-detail">延滞時の遅延損害金、利用停止措置</div>
+            </div>
+        </div>
+
+        <!-- DX課題セクション -->
+        <h2 class="section-title">業界が抱えるDX課題と解決策</h2>
+
+        <div class="issues-section">
+            <div class="issue-category">
+                <div class="issue-header issue-econtract">
+                    📱 電子契約で解決できる課題
+                </div>
+                <div class="issue-list">
+                    <div class="issue-item econtract">
+                        <div class="issue-name">紙契約書の郵送・保管コスト</div>
+                        <div class="issue-desc">年間数百万枚の契約書印刷・郵送費。倉庫保管料も膨大。電子化で年間数億円削減可能。</div>
+                    </div>
+                    <div class="issue-item econtract">
+                        <div class="issue-name">契約締結の時間的遅延</div>
+                        <div class="issue-desc">郵送往復で1〜2週間。電子契約なら即日締結可能。顧客満足度向上とキャンセル率低減。</div>
+                    </div>
+                    <div class="issue-item econtract">
+                        <div class="issue-name">店頭での契約手続きの煩雑さ</div>
+                        <div class="issue-desc">対面での記入・押印作業。電子署名なら非対面完結、コロナ禍で需要急増。</div>
+                    </div>
+                    <div class="issue-item econtract">
+                        <div class="issue-name">印紙税の負担</div>
+                        <div class="issue-desc">紙契約には印紙税が発生（例：100万円超のリース契約で2,000円/件）。電子契約は非課税。</div>
+                    </div>
+                    <div class="issue-item econtract">
+                        <div class="issue-name">契約書の紛失・改ざんリスク</div>
+                        <div class="issue-desc">紙の管理は人的ミス多発。電子契約はタイムスタンプで真正性担保。</div>
+                    </div>
+                    <div class="issue-item econtract">
+                        <div class="issue-name">加盟店との契約更新業務</div>
+                        <div class="issue-desc">数十万店舗の契約更新。電子化で一斉送信・自動リマインド可能。</div>
+                    </div>
+                    <div class="issue-item econtract">
+                        <div class="issue-name">社内承認フローの停滞</div>
+                        <div class="issue-desc">紙のハンコリレーで決裁遅延。ワークフロー連携で承認時間を75%短縮。</div>
+                    </div>
+                    <div class="issue-item econtract">
+                        <div class="issue-name">コンプライアンス監査対応</div>
+                        <div class="issue-desc">金融庁検査での契約書提出。電子保管なら即座に検索・提出可能。</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="issue-category">
+                <div class="issue-header issue-aireview">
+                    🤖 契約書AIレビューツールで解決できる課題
+                </div>
+                <div class="issue-list">
+                    <div class="issue-item aireview">
+                        <div class="issue-name">法務部門のレビュー工数逼迫</div>
+                        <div class="issue-desc">年間数万件の契約審査。AIで定型契約は自動チェック、法務は高リスク案件に集中。</div>
+                    </div>
+                    <div class="issue-item aireview">
+                        <div class="issue-name">契約書の不備による紛争発生</div>
+                        <div class="issue-desc">金利記載ミス、重要事項の抜け漏れ。AIが利息制限法違反、反社チェック漏れ等を検知。</div>
+                    </div>
+                    <div class="issue-item aireview">
+                        <div class="issue-name">与信審査の属人化</div>
+                        <div class="issue-desc">審査担当者のスキル差。AIスコアリングで客観的・公平な判定。与信精度向上。</div>
+                    </div>
+                    <div class="issue-item aireview">
+                        <div class="issue-name">規制改正への対応遅延</div>
+                        <div class="issue-desc">貸金業法、割賦販売法の改正。AI学習で最新規制に自動対応。ひな形の一斉更新。</div>
+                    </div>
+                    <div class="issue-item aireview">
+                        <div class="issue-name">多言語契約書の審査負荷</div>
+                        <div class="issue-desc">海外展開で英語・中国語契約増加。AIが多言語対応、翻訳・リスク判定を自動化。</div>
+                    </div>
+                    <div class="issue-item aireview">
+                        <div class="issue-name">契約条項の標準化不足</div>
+                        <div class="issue-desc">営業所ごとに独自条項。AIが過去契約を分析、ベストプラクティス抽出。</div>
+                    </div>
+                    <div class="issue-item aireview">
+                        <div class="issue-name">反社チェックの漏れ</div>
+                        <div class="issue-desc">新規取引先の反社データベース照合。AI-OCRで契約書から自動抽出、即時照合。</div>
+                    </div>
+                    <div class="issue-item aireview">
+                        <div class="issue-name">契約更新時のリスク見逃し</div>
+                        <div class="issue-desc">再リース、自動更新契約の条件変化。AIが市場金利、信用情報変動を分析、警告。</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="issue-category">
+                <div class="issue-header issue-management">
+                    📂 契約書管理サービスで解決できる課題
+                </div>
+                <div class="issue-list">
+                    <div class="issue-item management">
+                        <div class="issue-name">契約書の検索困難</div>
+                        <div class="issue-desc">倉庫に数百万件の紙契約。OCR×AIで全文検索可能化。検索時間を90%削減。</div>
+                    </div>
+                    <div class="issue-item management">
+                        <div class="issue-name">更新期限の管理ミス</div>
+                        <div class="issue-desc">自動更新条項の見落とし。管理システムで期限アラート、自動リマインド通知。</div>
+                    </div>
+                    <div class="issue-item management">
+                        <div class="issue-name">版管理（バージョン管理）の混乱</div>
+                        <div class="issue-desc">契約書の改訂履歴が不明。システムで全改訂履歴を自動記録、差分表示。</div>
+                    </div>
+                    <div class="issue-item management">
+                        <div class="issue-name">部門間での契約情報の分断</div>
+                        <div class="issue-desc">営業・法務・経理で情報共有不足。一元管理で全社アクセス、権限設定で情報統制。</div>
+                    </div>
+                    <div class="issue-item management">
+                        <div class="issue-name">監査・検査対応の工数</div>
+                        <div class="issue-desc">金融庁、会計監査での資料提出。管理システムで瞬時に該当契約を抽出、レポート出力。</div>
+                    </div>
+                    <div class="issue-item management">
+                        <div class="issue-name">債権金額の集計精度</div>
+                        <div class="issue-desc">リース残債、未収金の把握困難。契約データと会計システム連携で自動集計。</div>
+                    </div>
+                    <div class="issue-item management">
+                        <div class="issue-name">災害時の契約書消失リスク</div>
+                        <div class="issue-desc">火災・地震での紙契約喪失。クラウド保管で地理的分散、バックアップ自動化。</div>
+                    </div>
+                    <div class="issue-item management">
+                        <div class="issue-name">M&A時のDD（デューデリジェンス）</div>
+                        <div class="issue-desc">買収対象企業の契約精査。管理システムで全契約リストを即座に提供、DD期間短縮。</div>
+                    </div>
+                    <div class="issue-item management">
+                        <div class="issue-name">子会社・関連会社の契約統制</div>
+                        <div class="issue-desc">グループ各社で契約管理バラバラ。統一プラットフォームでガバナンス強化。</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 力関係マトリクス -->
+        <h2 class="section-title">業界内の力関係マトリクス</h2>
+        <table class="matrix-table">
+            <thead>
+                <tr>
+                    <th>影響を与える側 ↓</th>
+                    <th>メガバンクG</th>
+                    <th>大手信販</th>
+                    <th>大手リース</th>
+                    <th>独立系</th>
+                    <th>地域金融系</th>
+                    <th>加盟店/販売店</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>メガバンクG</strong></td>
+                    <td>-</td>
+                    <td><span class="influence-high">◎ 極大</span><br>資本支配、経営方針</td>
+                    <td><span class="influence-high">◎ 極大</span><br>資金調達、M&A指示</td>
+                    <td><span class="influence-medium">○ 中</span><br>資金供給</td>
+                    <td><span class="influence-medium">○ 中</span><br>業務提携</td>
+                    <td><span class="influence-low">△ 小</span><br>間接的</td>
+                </tr>
+                <tr>
+                    <td><strong>大手信販</strong></td>
+                    <td><span class="influence-low">△ 小</span><br>収益貢献</td>
+                    <td>-</td>
+                    <td><span class="influence-low">△ 小</span><br>提携カード</td>
+                    <td><span class="influence-medium">○ 中</span><br>業務受託</td>
+                    <td><span class="influence-medium">○ 中</span><br>保証提携</td>
+                    <td><span class="influence-high">◎ 極大</span><br>手数料決定権</td>
+                </tr>
+                <tr>
+                    <td><strong>大手リース</strong></td>
+                    <td><span class="influence-low">△ 小</span><br>収益貢献</td>
+                    <td><span class="influence-low">△ 小</span><br>顧客紹介</td>
+                    <td>-</td>
+                    <td><span class="influence-medium">○ 中</span><br>業務委託</td>
+                    <td><span class="influence-medium">○ 中</span><br>協調融資</td>
+                    <td><span class="influence-high">◎ 極大</span><br>リース条件設定</td>
+                </tr>
+                <tr>
+                    <td><strong>独立系</strong></td>
+                    <td><span class="influence-low">△ 小</span><br>ニッチ市場</td>
+                    <td><span class="influence-low">△ 小</span><br>競合関係</td>
+                    <td><span class="influence-low">△ 小</span><br>競合関係</td>
+                    <td>-</td>
+                    <td><span class="influence-low">△ 小</span><br>地域競合</td>
+                    <td><span class="influence-medium">○ 中</span><br>柔軟対応</td>
+                </tr>
+                <tr>
+                    <td><strong>地域金融系</strong></td>
+                    <td><span class="influence-low">△ 小</span><br>限定的</td>
+                    <td><span class="influence-low">△ 小</span><br>保証依存</td>
+                    <td><span class="influence-low">△ 小</span><br>協調融資</td>
+                    <td><span class="influence-low">△ 小</span><br>地域競合</td>
+                    <td>-</td>
+                    <td><span class="influence-medium">○ 中</span><br>地域密着</td>
+                </tr>
+                <tr>
+                    <td><strong>加盟店/販売店</strong></td>
+                    <td><span class="influence-low">△ 小</span><br>間接的</td>
+                    <td><span class="influence-medium">○ 中</span><br>加盟店手数料交渉</td>
+                    <td><span class="influence-medium">○ 中</span><br>物件紹介</td>
+                    <td><span class="influence-low">△ 小</span><br>取引先選定</td>
+                    <td><span class="influence-low">△ 小</span><br>地域情報</td>
+                    <td>-</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="legend">
+            <div class="legend-item">
+                <div class="legend-color" style="background: #ff6b6b;"></div>
+                <div>◎ 極大：資本・経営支配レベルの強い影響力</div>
+            </div>
+            <div class="legend-item">
+                <div class="legend-color" style="background: #ffa726;"></div>
+                <div>○ 中：業務提携、条件交渉での影響力</div>
+            </div>
+            <div class="legend-item">
+                <div class="legend-color" style="background: #66bb6a;"></div>
+                <div>△ 小：限定的・間接的な影響力</div>
+            </div>
+        </div>
+
+        <!-- 業界トレンドと今後の展望 -->
+        <div class="trend-box">
+            <div class="trend-title">🚀 業界トレンドと今後の展望（2026年以降）</div>
+            <div class="trend-item">
+                <strong>完全キャッシュレス社会への加速：</strong>2027年に現金決済比率20%以下へ。クレジットカード、QRコード、BNPLの三つ巴競争。信販各社はポイント経済圏の構築で囲い込み強化。
+            </div>
+            <div class="trend-item">
+                <strong>組込型金融（Embedded Finance）の台頭：</strong>EC、配車、医療などあらゆるサービスに決済・与信機能を組込み。プラットフォーマーとの提携が生命線。API連携の高度化。
+            </div>
+            <div class="trend-item">
+                <strong>脱炭素・ESG投資の本格化：</strong>再エネ設備リース、EVリース、グリーンボンド発行。環境価値を定量化し、リース契約に反映。サステナビリティレポート開示義務化。
+            </div>
+            <div class="trend-item">
+                <strong>AI与信審査の全面導入：</strong>ビッグデータ×機械学習で瞬時に信用判定。代替データ（SNS、購買履歴）活用で金融包摂。与信精度向上と不良債権率低減の両立。
+            </div>
+            <div class="trend-item">
+                <strong>サブスクリプションモデルへの転換：</strong>所有から利用へ。自動車、家電、IT機器の月額定額制。リース各社はMaaS（Mobility as a Service）等に参入。顧客LTVの最大化。
+            </div>
+            <div class="trend-item">
+                <strong>国際展開とクロスボーダー取引：</strong>ASEAN、インド市場での現地法人設立。航空機、船舶などグローバル資産のリース拡大。為替リスク管理と現地規制対応が課題。
+            </div>
+            <div class="trend-item">
+                <strong>規制強化とコンプライアンス高度化：</strong>マネーロンダリング対策、個人情報保護（GDPR、個人情報保護法改正）。RegTech導入でリアルタイム監視。金融庁の立入検査常態化。
+            </div>
+            <div class="trend-item">
+                <strong>業界再編とM&A加速：</strong>地域金融機関の経営統合に伴うリース子会社統廃合。フィンテック企業の買収。異業種参入（通信、小売、メーカー）による競争激化。
+            </div>
+        </div>
+
+        <!-- フッター -->
+        <footer style="text-align: center; margin-top: 60px; padding: 30px; border-top: 2px solid #3d4b6e; color: #a8b8d8;">
+            <p style="font-size: 1.1em; margin-bottom: 10px;">信販・リース業界 詳細構造図 2026</p>
+            <p style="font-size: 0.9em;">このドキュメントは公開情報および業界動向分析に基づき作成されています。</p>
+            <p style="font-size: 0.85em; margin-top: 15px;">© 2026 Industry Analysis Report. All data is for reference purposes.</p>
+        </footer>
+    </div>
+</body>
+</html>
